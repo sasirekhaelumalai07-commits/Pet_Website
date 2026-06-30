@@ -1,0 +1,120 @@
+/* ===================================
+   TRENDING COMPONENT
+   =================================== */
+
+.trending-grid {
+  display: grid;
+  gap: 24px;
+}
+
+/* .trend-card {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  border-radius: 32px;
+  padding: 28px;
+  background: #fff;
+  box-shadow: var(--shadow-soft);
+} */
+
+.trend-card {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  height: 350px; /* same height for all cards */
+
+  border-radius: 32px;
+  padding: 28px;
+  background: #fff;
+  box-shadow: var(--shadow-soft);
+
+  overflow: hidden;
+}
+
+.trend-card.reverse {
+  flex-direction: row-reverse;
+}
+
+.trend-card.reverse .trend-copy {
+  text-align: right;
+}
+
+/* .trend-image {
+  border-radius: 28px;
+  overflow: hidden;
+  min-height: 320px;
+} */
+
+.trend-image {
+  flex: 0 0 45%;
+
+  height: 100%;
+
+  border-radius: 28px;
+  overflow: hidden;
+}
+
+.trend-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.trend-copy {
+  display: grid;
+  gap: 16px;
+ 
+}
+
+.trend-badge {
+  display: inline-flex;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: #f8e2d1;
+  color: #b85e2e;
+  font-weight: 700;
+  font-size: 0.9rem;
+   justify-content: center;
+}
+
+.trend-copy h3 {
+  margin: 0;
+  font-size: clamp(1.9rem, 2.2vw, 2.35rem);
+  color: #3c2a20;
+}
+
+.trend-copy p {
+  margin: 0;
+  color: #6d5850;
+  line-height: 1.75;
+}
+.trend-copy {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  gap: 16px;
+
+  height: 100%;
+}
+
+@media (max-width: 768px) {
+  .trend-card,
+  .trend-card.reverse {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .trend-image {
+    width: 100%;
+    height: 250px;
+  }
+
+  .trend-copy,
+  .trend-card.reverse .trend-copy {
+    text-align: center;
+  }
+}

@@ -1,0 +1,143 @@
+/* ===================================
+   SHOP BY PET COMPONENT
+   =================================== */
+
+.section {
+  padding: 64px 0;
+}
+
+.panel {
+  background: #fff;
+  border-radius: 36px;
+  box-shadow: var(--shadow-soft);
+  padding: 40px;
+}
+
+.soft {
+  background: #fffaf3;
+}
+
+.section-header {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.section-label {
+  color: #d47d49;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.85rem;
+}
+
+.section h2 {
+  margin: 0;
+  font-size: clamp(2rem, 2.5vw, 2.8rem);
+  line-height: 1.05;
+  color: #3f2b20;
+}
+
+.section p {
+  margin: 0;
+  color: #6f5d53;
+  max-width: 720px;
+}
+
+.category-grid {
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 24px 18px;
+  border-radius: 28px;
+  background: #fff;
+  box-shadow: 0 14px 36px rgba(122, 83, 62, 0.12);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.category-card:hover,
+.category-card:focus-visible {
+  transform: translateY(-4px);
+  background: #fff4e9;
+  box-shadow: 0 24px 52px rgba(130, 88, 62, 0.18);
+}
+
+.category-image-wrap {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 4px rgba(255, 255, 255, 0.7);
+}
+
+.category-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.category-card:hover img {
+  transform: scale(1.08);
+}
+
+.category-card span {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #4a3427;
+}
+/* ===================================
+   HORIZONTAL CATEGORY SCROLL
+   =================================== */
+
+.category-scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 10px;
+
+  scrollbar-width: thin;
+  scroll-behavior: smooth;
+}
+
+/* Chrome scrollbar  */
+.category-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.category-scroll::-webkit-scrollbar-thumb {
+  background: #f4c8a0;
+  border-radius: 20px;
+}
+
+.category-grid {
+  display: flex;
+  gap: 20px;
+
+  width: max-content;
+}
+
+.category-item {
+  flex: 0 0 220px;
+} 
+.category-scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  scroll-behavior: smooth;
+
+  /* Firefox */
+  scrollbar-width: none;
+
+  /* IE/Edge */
+  -ms-overflow-style: none;
+}
+
+/* Chrome, Safari */
+.category-scroll::-webkit-scrollbar {
+  display: none;
+}

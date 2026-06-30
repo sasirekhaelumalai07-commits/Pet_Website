@@ -1,0 +1,257 @@
+
+/* ===================================
+   NAVBAR COMPONENT
+   =================================== */
+
+
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  width: 100%;
+  padding: 18px 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: rgba(255, 251, 246, 0.95);
+  backdrop-filter: blur(18px);
+
+  box-shadow: 0 12px 40px rgba(109, 78, 57, 0.08);
+}
+
+.brand,
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-mark,
+.footer-mark {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, #e78a47, #f5b27d);
+  box-shadow: 0 18px 34px rgba(224, 142, 92, 0.2);
+}
+
+.brand-name {
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.brand-tag {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.nav-link {
+  color: var(--brown);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+  color: #d46f33;
+  transform: translateY(-1px);
+}
+
+.icon-button {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  color: var(--brown);
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 12px 24px rgba(190, 153, 129, 0.16);
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.icon-button:hover,
+.icon-button:focus-visible {
+  transform: translateY(-2px);
+  background: #fff;
+}
+
+
+/* =========================
+   HEADER ACTIONS
+========================= */
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* =========================
+   LOGIN BUTTON
+========================= */
+
+.login-btn {
+  height: 48px;
+  padding: 0 24px;
+
+  border-radius: 16px;
+
+  background: linear-gradient(
+    135deg,
+    #f89e59,
+    #e05c2e
+  );
+
+  color: #fff;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  box-shadow: 0 12px 24px rgba(224, 118, 86, 0.22);
+
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* =========================
+   NAVBAR IMPROVEMENTS
+========================= */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+
+  position: absolute;
+
+  left: 0;
+  bottom: -6px;
+
+  width: 0;
+  height: 2px;
+
+  background: #e98650;
+
+  transition: 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+
+/* ==========================
+   MODAL OVERLAY
+========================== */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0,0,0,0.45);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 2000;
+}
+
+/* ==========================
+   MODAL
+========================== */
+
+.custom-modal {
+  width: 90%;
+  max-width: 450px;
+
+  background: #fff;
+  border-radius: 24px;
+
+  padding: 30px;
+
+  position: relative;
+
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+}
+
+.custom-modal h3 {
+  margin-bottom: 20px;
+}
+
+/* ==========================
+   CLOSE BUTTON
+========================== */
+
+.close-btn {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* ==========================
+   INPUT
+========================== */
+
+.modal-input {
+  width: 100%;
+  padding: 14px 16px;
+
+  margin-bottom: 15px;
+
+  border: 1px solid #ddd;
+  border-radius: 12px;
+
+  outline: none;
+}
+
+/* ==========================
+   LOGIN BUTTON
+========================== */
+
+.login-submit {
+  width: 100%;
+  padding: 14px;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #f89e59,
+    #e05c2e
+  );
+
+  color: white;
+  font-weight: 600;
+
+  cursor: pointer;
+}
